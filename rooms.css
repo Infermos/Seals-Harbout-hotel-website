@@ -50,6 +50,7 @@ h1, h2, h3, h4 {
 }
 
 .room-header h1:after {
+    display: none;
     content: '';
     position: absolute;
     bottom: -15px;

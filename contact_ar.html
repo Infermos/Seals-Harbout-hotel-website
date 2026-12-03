@@ -3,11 +3,11 @@
 <head>
     <link rel="icon" type="image/png" href="/save_icon.jpg" />
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <title>Seals Harbour Hotel | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seals Harbor Hotel | Home</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="contact.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
         <style>
         .lang-menu .selected-lang:before {
@@ -91,7 +91,6 @@
         <div class="ct-hero-bg" style="background-image: url('rooftopDine.jpg');"></div>
         <div class="ct-hero-overlay"></div>
         <div class="ct-hero-content">
-            <span class="ct-hero-tag">فندق Seals Harbour · ويليغاما</span>
             <h1>联系我们</h1>
             <p>我们很乐意收到您的来信。随时与我们联系。</p>
         </div>
@@ -201,7 +200,7 @@
             <div class="map-container">
                 <h2>如何找到我们</h2>
                 <div class="map-wrapper">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3968.158058141157!2d80.43212427498831!3d5.9729598940118676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae11547cffca11f%3A0x3cb7f7e3bd8590f4!2sSeals%20Harbor%20Hotel!5e0!3m2!1sen!2slk!4v1749178250601!5m2!1sen!2slk" width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe data-consent="embeds" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3968.158058141157!2d80.43212427498831!3d5.9729598940118676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae11547cffca11f%3A0x3cb7f7e3bd8590f4!2sSeals%20Harbor%20Hotel!5e0!3m2!1sen!2slk!4v1749178250601!5m2!1sen!2slk" width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </div>
         </div>
@@ -209,6 +208,19 @@
 
     <footer>
         <div class="footer-container">
+            <div class="footer-brand">
+                <a class="footer-brand__name" href="home_ar.html">
+                    <span class="footer-brand__mark" aria-hidden="true"><img src="save_icon.jpg" alt="" width="52" height="52" loading="lazy"></span>
+                    <span><strong>Seals Harbor Hotel</strong><small>韦利格默 · 斯里兰卡</small></span>
+                </a>
+                <p>位于斯里兰卡韦利格默的海滨酒店，距海岸仅几步之遥。</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/sealsharborhotel/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/94773264818" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/seals_harbor_hotel/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
             <div class="footer-column">
                 <h3>快速链接</h3>
                 <ul>
@@ -242,16 +254,12 @@
                     <input type="email" placeholder="您的电子邮件地址" required>
                     <button type="submit">订阅</button>
                 </form>
-                <div class="social-icons">
-                    <a href="https://www.facebook.com/sealsharborhotel/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://wa.me/94773264818" class="social-icon"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://www.instagram.com/seals_harbor_hotel/" class="social-icon"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                </div>
             </div>
         </div>
+        <div class="footer-watermark" aria-hidden="true"><span>Seals Harbor</span> <em>Hotel</em></div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Seals Harbour Hotel. All Rights Reserved.</p>
+            <p>&copy; 2026 Seals Harbor Hotel. All Rights Reserved. <span class="footer-credit">&middot; 设计：Revmonic</span></p>
+            <nav class="footer-legal"><a href="privacy.html">隐私政策</a><button type="button" data-cookie-settings>Cookie 设置</button></nav>
         </div>
     </footer>
 
@@ -315,6 +323,8 @@ if (contactForm) {
 }
     </script>
     
+<script src="fx.js" defer></script>
+<script src="consent.js" defer></script>
 </body>
 </html>
 

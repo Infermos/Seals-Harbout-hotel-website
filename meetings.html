@@ -3,11 +3,11 @@
 <head>
     <link rel="icon" type="image/png" href="/save_icon.jpg" />
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <title>Seals Harbour Hotel | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seals Harbor Hotel | Home</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="gallery.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
         <style>
         .lang-menu .selected-lang:before {
@@ -100,7 +100,7 @@
                     </div>
                 </div>
                 <h3>There are no meetings or special events at the moment</h3>
-                <p>Check back later for updates on upcoming events and gatherings at Seals Harbour Hotel.</p>
+                <p>Check back later for updates on upcoming events and gatherings at Seals Harbor Hotel.</p>
                 <button class="contact-btn" onclick="window.location.href='contact.html'">Contact Us About Hosting an Event</button>
             </div>
         </div>
@@ -108,6 +108,19 @@
 
     <footer>
         <div class="footer-container">
+            <div class="footer-brand">
+                <a class="footer-brand__name" href="home.html">
+                    <span class="footer-brand__mark" aria-hidden="true"><img src="save_icon.jpg" alt="" width="52" height="52" loading="lazy"></span>
+                    <span><strong>Seals Harbor Hotel</strong><small>Weligama · Sri Lanka</small></span>
+                </a>
+                <p>A seaside hotel just steps from the shore in Weligama, Sri Lanka.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/sealsharborhotel/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/94773264818" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/seals_harbor_hotel/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
             <div class="footer-column">
                 <h3>Quick Links</h3>
                 <ul>
@@ -141,16 +154,12 @@
                     <input type="email" placeholder="Your email address" required>
                     <button type="submit">Subscribe</button>
                 </form>
-                <div class="social-icons">
-                    <a href="https://www.facebook.com/sealsharborhotel/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://wa.me/94773264818" class="social-icon"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://www.instagram.com/seals_harbor_hotel/" class="social-icon"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                </div>
             </div>
         </div>
+        <div class="footer-watermark" aria-hidden="true"><span>Seals Harbor</span> <em>Hotel</em></div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Seals Harbour Hotel. All Rights Reserved.</p>
+            <p>&copy; 2026 Seals Harbor Hotel. All Rights Reserved. <span class="footer-credit">&middot; Designed by Revmonic</span></p>
+            <nav class="footer-legal"><a href="privacy.html">Privacy Policy</a><button type="button" data-cookie-settings>Cookie settings</button></nav>
         </div>
     </footer>
     
@@ -213,5 +222,7 @@
     </script>
  
     
+<script src="fx.js" defer></script>
+<script src="consent.js" defer></script>
 </body>
 </html>
